@@ -1,0 +1,1 @@
+console.log("Buku Alamat Kurir v2.0");

@@ -1,0 +1,25 @@
+{
+  "name": "Buku Alamat Kurir",
+  "short_name": "Alamat Kurir",
+  "description": "Catatan alamat, nomor HP, dan foto rumah pelanggan untuk kurir",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f1e7",
+  "theme_color": "#1c1a17",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
